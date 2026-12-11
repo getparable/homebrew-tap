@@ -1,16 +1,16 @@
 class Aiu < Formula
   desc "Live Claude, Codex, and Antigravity usage limits for every account you hold"
   homepage "https://github.com/getparable/aiu"
-  url "https://github.com/getparable/aiu/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "386a498dc155389928677e6cb28e0f1e577d67b0243a987326096ee01ef7d616"
+  url "https://github.com/getparable/aiu/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "f4c8879f4d7a50f913d0f1281145b8551952720371fc6fe50b8cb549da47a798"
   license "MIT"
   head "https://github.com/getparable/aiu.git", branch: "main"
 
   # Prebuilt for Apple Silicon on macOS 27, so installs there pour in seconds and
   # need no Xcode. Other supported Macs build from source with Xcode 27.
   bottle do
-    root_url "https://github.com/getparable/aiu/releases/download/v0.4.1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0db9ec45328a7822291372dd77258bf678d3ae382eb27bfb85a090164d843ac3"
+    root_url "https://github.com/getparable/aiu/releases/download/v0.4.2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "33571d68ff8be65cbe475d6c8a2dbca676ce1fed3ac21978587cb972ae442799"
   end
 
   depends_on "go" => :build
